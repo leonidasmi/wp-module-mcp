@@ -14,6 +14,7 @@ class Users {
 	private const READ_CONTEXT_SCHEMA = array(
 		'type'        => 'string',
 		'enum'        => array( 'view', 'edit' ),
+		'default'     => 'edit',
 		'description' => 'WordPress REST `context`. `edit` (the default) includes e-mail addresses, roles and capabilities; `view` is the public profile alone.',
 	);
 
